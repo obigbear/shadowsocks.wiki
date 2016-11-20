@@ -1,3 +1,5 @@
+https://github.com/shadowsocks/shadowsocks/wiki
+
 About This Project
 
 Shadowsocks is a fast tunnel proxy that helps you bypass firewalls.
